@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8f4" />
+  <meta name="description" content="A lightweight static website hosted with Azure Blob Storage static website hosting." />
+  <title>Azure Static Website | Cloud Foundations</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Cloud Foundations home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>Cloud Foundations</span>
+      </a>
+      <span class="header-note">Project 01 · Azure Storage</span>
+    </header>
+
+    <main class="main-content">
+      <section class="hero" aria-labelledby="page-title">
+        <span class="eyebrow">Simple by design</span>
+        <h1 id="page-title">A little website. A lot less infrastructure.</h1>
+        <p class="intro">
+          Serve a fast, secure static site straight from Azure Blob Storage.
+          No virtual machines, web servers, or backend to maintain.
+        </p>
+        <div class="actions">
+          <a class="btn" href="/non-existent-page">
+            Try the custom 404 <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-secondary" href="./404.html">See the error page</a>
+        </div>
+      </section>
+
+      <aside class="info-card" aria-label="Hosting details">
+        <p class="card-label">The essentials</p>
+        <span class="status">Static-hosting ready</span>
+        <h2>Built for the browser</h2>
+        <p class="card-copy">
+          Azure serves these files from the special <code>$web</code> container.
+          HTML and styles run on the visitor’s device.
+        </p>
+        <div class="meta">
+          <div class="meta-item">
+            <span>Azure service</span>
+            <strong>Blob Storage</strong>
+          </div>
+          <div class="meta-item">
+            <span>Hosting model</span>
+            <strong>Static website</strong>
+          </div>
+          <div class="meta-item">
+            <span>Redundancy</span>
+            <strong>Standard LRS*</strong>
+          </div>
+          <div class="meta-item">
+            <span>Operations</span>
+            <strong>No server upkeep</strong>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <span>* LRS is an example account configuration, not a deployment guarantee.</span>
+      <a href="/404.html">View the 404 page</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8f4" />
+  <meta name="description" content="The requested page could not be found." />
+  <title>Page Not Found | Azure Static Website</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="page-shell error">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Cloud Foundations home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>Cloud Foundations</span>
+      </a>
+      <span class="header-note">Azure Static Website</span>
+    </header>
+
+    <main class="main-content">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="error-code" aria-hidden="true">404</p>
+        <span class="eyebrow">Wrong turn</span>
+        <h1 id="page-title">This page isn’t here.</h1>
+        <p class="intro">
+          The address may be outdated, or the page may have moved. The rest of
+          the site is still just a click away.
+        </p>
+        <a class="btn" href="./index.html">
+          Back to the homepage <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </section>
+
+      <aside class="info-card" aria-label="About this error page">
+        <p class="card-label">A friendly fallback</p>
+        <h2>Custom 404, built in</h2>
+        <p class="card-copy">
+          Configure <code>404.html</code> as the error document in your Azure
+          Storage static website settings. Azure can then show this page for
+          missing content.
+        </p>
+        <div class="meta">
+          <div class="meta-item">
+            <span>HTTP status</span>
+            <strong>404 Not Found</strong>
+          </div>
+          <div class="meta-item">
+            <span>Shared styling</span>
+            <strong>style.css</strong>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <span>Project 01 · Cloud Foundations</span>
+      <a href="/">Return home</a>
+    </footer>
+  </div>
+</body>
+</html>
